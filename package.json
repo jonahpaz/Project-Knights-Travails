@@ -1,0 +1,24 @@
+{
+  "name": "project-knights-travails",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/jonahpaz/Project-Knights-Travails#readme",
+  "bugs": {
+    "url": "https://github.com/jonahpaz/Project-Knights-Travails/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonahpaz/Project-Knights-Travails.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "graph.test.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.7",
+    "jest": "^30.4.2"
+  }
+}
